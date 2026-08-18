@@ -712,31 +712,23 @@ Frontend:
 http://localhost:3000
 ```
 
----
+## 21. Demo Video
 
-## 23. Repository
+A complete demonstration of the Expense Approval Module is available below.
 
-GitHub Repository:
+The video demonstrates:
 
-```text
-[Add GitHub repository URL here]
-```
+* Employee login
+* Expense submission
+* Automatic approval for expenses up to ₹10,000
+* Pending expenses above ₹10,000
+* Manager login
+* Manager approval
+* Manager rejection with a rejection reason
+* Monthly expense limit validation
+* Expense status updates
 
----
+**Demo Video:** [Watch the complete project demonstration]
+Link: https://youtu.be/pIY_IaqQA7k
 
-## 24. Submission
 
-The repository contains:
-
-* FastAPI backend
-* Next.js frontend
-* MySQL database integration
-* SQLAlchemy models
-* JWT authentication
-* Role-based authorization
-* Expense approval/rejection workflow
-* Environment variable example
-* Project documentation
-* Demonstration video submitted separately
-
-The assessment requests the Git repository URL as the final submission.
